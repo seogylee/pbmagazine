@@ -46,17 +46,27 @@
 				</span>
 			</a>
 
-			<!-- Coming Soon 1 -->
-			<div class="rounded-2xl border border-dashed border-gray-200 bg-gray-50 p-8">
-				<div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-gray-100 text-2xl">
-					<svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+			<!-- Paddle Swap -->
+			<a
+				href="https://swap.pbmagazine.cc"
+				class="group rounded-2xl border border-gray-200 bg-white p-8 shadow-sm transition-all hover:border-orange-300 hover:shadow-md"
+			>
+				<div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-orange-100 text-2xl">
+					<svg class="h-6 w-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
 					</svg>
 				</div>
-				<h3 class="text-lg font-bold text-gray-400">매거진</h3>
-				<p class="mt-2 text-sm text-gray-400">피클볼 뉴스와 팁</p>
-				<span class="mt-4 inline-block text-sm font-medium text-gray-300">준비중</span>
-			</div>
+				<h3 class="text-lg font-bold text-gray-900 group-hover:text-orange-700">Paddle Swap</h3>
+				<p class="mt-2 text-sm text-gray-500">
+					피클볼 패들 중고거래 플랫폼
+				</p>
+				<span class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-orange-600 group-hover:text-orange-700">
+					바로가기
+					<svg class="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+					</svg>
+				</span>
+			</a>
 
 			<!-- Coming Soon 2 -->
 			<div class="rounded-2xl border border-dashed border-gray-200 bg-gray-50 p-8">
